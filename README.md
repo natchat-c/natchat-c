@@ -1,4 +1,4 @@
-# Hi, I'm Natchat.
+# About me
 
 I'm an aspiring electrical and computer engineer interested in applied mathematics, computational modelling, and building technology that solves practical problems.
 
